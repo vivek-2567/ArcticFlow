@@ -1,0 +1,5 @@
+event_generator/__pycache__
+.venv/
+.github/
+.env
+.DS_Store
